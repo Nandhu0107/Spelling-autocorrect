@@ -11,8 +11,8 @@ An edit-distance spelling corrector built on the NLTK Brown corpus and compared 
 ## Getting Started
 
 ```bash
-git clone https://github.com/Nandhu0107/spelling-autocorrect.git
-cd spelling-autocorrect
+git clone https://github.com/Nandhu0107/Spelling-autocorrect.git
+cd Spelling-autocorrect
 python -m venv .venv
 ```
 
